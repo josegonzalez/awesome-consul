@@ -174,6 +174,7 @@ This is a list of awesome third-party consul projects, libraries.
 ### UI
 + [consul-power-ui](https://github.com/shweshi/consul-power-ui)
 + [Hashi-UI](https://github.com/jippi/hashi-ui)
++ [Orbit for Consul](https://plugins.jetbrains.com/plugin/35392-orbit-for-consul) - Consul client for JetBrains IDEs: K/V editing with check-and-set, environment diff, services and health.
 
 ### Errata
 
